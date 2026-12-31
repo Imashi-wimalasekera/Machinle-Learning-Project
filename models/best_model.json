@@ -1,0 +1,15 @@
+{
+  "model_name": "Extra Trees",
+  "test_metrics": {
+    "model": "Naive Persistence",
+    "validation_mae": 50.15743666169896,
+    "validation_rmse": 122.21205718955773,
+    "validation_r2": 0.7729975064166753,
+    "test_mae": 35.78367647058824,
+    "test_rmse": 90.58132158128277,
+    "test_r2": 0.8805945921540681,
+    "test_mape": 7.053558471803731,
+    "test_wape": 7.016054932190399,
+    "training_seconds": 0.048378944396972656
+  }
+}
