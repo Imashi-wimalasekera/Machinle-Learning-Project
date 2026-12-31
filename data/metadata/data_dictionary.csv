@@ -1,0 +1,18 @@
+column_name,data_type,description,unit,example_value,source_or_derivation
+observation_date,date,Reporting week date,ISO 8601,2026-11-01,Derived from official report title
+week_start_date,date,Start of reporting week,ISO 8601,2026-11-01,Derived from report title
+week_end_date,date,End of reporting week,ISO 8601,2026-11-07,Derived from report title
+year,integer,Observation year,year,2026,Derived
+month,integer,Observation month,month number,11,Derived
+week_number,integer,Week number within month,1-5,1,Derived
+product_name,string,Standardized food product name,text,Carrot,Standardized from PDF item name
+product_category,string,Broad product category,text,Vegetable,Derived
+district,string,Geographic reporting area,text,Colombo,Official report coverage
+market_name,string,Market coverage label,text,Main Markets in Colombo District,Official report
+measurement_unit,string,Original unit preserved,text,1 kg.,Extracted from PDF
+average_retail_price_lkr,float,Weekly average retail price,LKR,517.24,Extracted from official PDF
+minimum_price_lkr,float,Minimum reported price,LKR,480.00,Extracted when available
+maximum_price_lkr,float,Maximum reported price,LKR,560.00,Extracted when available
+source_url,string,Official report URL,URL,https://www.statistics.gov.lk/,Official DCS source
+source_filename,string,Original report filename,text,DCSB-WRP-2026-11-W1.pdf,Official report
+source_page_number,integer,PDF page containing observation,page,1,Extracted
