@@ -84,6 +84,4 @@ notebooks/
 pytest -q
 ```
 
-## Deployment
 
-Local deployment uses `streamlit run app.py`. For Streamlit Community Cloud, publish this repository publicly and set the main file to `app.py`. Include processed data and the saved model in the repository.
